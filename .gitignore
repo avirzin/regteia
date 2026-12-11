@@ -222,3 +222,6 @@ __marimo__/
 # Regteia
 _upstream/
 node_modules/
+
+# Others
+CLAUDE.md
