@@ -117,7 +117,7 @@ a locale file is missing a key. Corpus data (titles, ementas, series names, upst
 Requirements: Docker. [uv](https://docs.astral.sh/uv/) only if you want to run the CLI or MCP from the host.
 
 ```bash
-git clone https://github.com/<owner>/regteia && cd regteia
+git clone https://github.com/avirzin/regteia && cd regteia
 cp .env.example .env                      # set NEO4J_PASSWORD
 docker compose up -d                      # Neo4j, updater, web app
 docker compose logs -f updater            # first run clones upstream and loads everything (a few minutes + download)
