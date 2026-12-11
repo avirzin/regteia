@@ -225,3 +225,4 @@ node_modules/
 
 # Others
 CLAUDE.md
+.DS_Store
